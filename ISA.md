@@ -156,6 +156,7 @@ Build a working RSS ingestion CLI (`momentum`) in Bun/TypeScript that polls 14 c
 - 2026-06-10: Added illusivedan.com (Dan Guido, Trail of Bits CEO) as tier 1 with category_bias [ai-security, industry]. Site declares RSS at /rss.xml, so it belongs in sources.json — not watchlist.json (the scraper list, reserved for non-RSS sites).
 - 2026-06-10: Drift found and fixed — "Daniel Stenberg (curl)" existed only in the repo's bundled sources.json, never in the live `~/.config/momentum/sources.json` that ingest actually reads (0 articles ever ingested). Root cause: repo copy edited after the first-run fork; the live config is the ingestion point. Synced. Watch for this on future source additions: edit the live config, mirror to repo.
 - 2026-06-10: show-math — delegation floor (E2 ≥1) relaxed: single-registry config edit plus one CLI verification run; an agent adds spawn latency with zero parallelism benefit. ISC soft floor 16 → 12: natural atomic-probe granularity produced 12; padding would create non-atomic filler.
+- 2026-12-09: Added awesome-bof (chryzsh) commits Atom feed (github.com, tier 3, bias tool-release+tradecraft) — the GitHub Pages search site (chryzsh.github.io/awesome-bof) has no RSS; commits/main.atom is the change signal and releases.atom is empty. Drift found during mirror check: live-only Bad Sector Labs Mastodon entry (infosec.exchange/@badsectorlabs) synced into repo copy per the edit-live-mirror-to-repo rule. Verified via scoped ingest (--sources + scratch --data-dir): 20 new first run, 0 new / 20 skipped second run.
 
 ## Verification
 

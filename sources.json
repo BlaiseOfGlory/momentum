@@ -1564,5 +1564,24 @@
       "breach",
       "vulnerability"
     ]
+  },
+  {
+    "name": "Bad Sector Labs",
+    "domain": "infosec.exchange",
+    "rss_url": "https://infosec.exchange/@badsectorlabs.rss",
+    "tier": 3,
+    "category_bias": [
+      "vulnerability"
+    ]
+  },
+  {
+    "name": "awesome-bof (chryzsh)",
+    "domain": "github.com",
+    "rss_url": "https://github.com/chryzsh/awesome-bof/commits/main.atom",
+    "tier": 3,
+    "category_bias": [
+      "tool-release",
+      "tradecraft"
+    ]
   }
 ]
